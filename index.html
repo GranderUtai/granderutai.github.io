@@ -15,12 +15,24 @@
 	<meta property="og:description" content="my site hello">
 	<!-- <meta property="og:image" content="https://granderutai.github.io/images/fatudinious.png"> -->
 	<meta name="theme-color" content="#F37700">
+	<style>
+		#fat {
+			width: 32px;
+			height: 32px;
+			background-image: url('images/fatsheet.png');
+			background-repeat: no-repeat;
+			background-size: auto 32px;
+			image-rendering: pixelated;
+			cursor: pointer;
+			display: inline-block;
+		}
+	</style>
 </head>
 <body>
 	<h1 class="attention" style="text-align: center">Hello guys welcome to my new web sit</h1>
 	<p class="hint faded" title="first ever paragraph added to this site. it serves as a relic of the past and will remain here" style="text-align: center; font-style: italic; cursor: help">わえｆ；わ；じえ；じおわふぇqefeqfeqooooooooopppppppp</p>
-	<img src="images/fatudinious.png" alt="fatudinious">
-	<img src="images/thcredit.png" height="32" style="padding-left: 3px"/>
+	<div id="fat"></div>
+	<div id="fatspeechbubble" class="speechbubble"> i was made by lamp_shadr </div>
 	<br>
 	<a class="attention" href="./redxshrine" style="font-size: 10px"><i>CLICK HERE FOR FUN!</i></a>
     <hr>
@@ -133,5 +145,40 @@
 			link.setAttribute('target', '_blank');
 			link.setAttribute('rel', 'noopener noreferrer');
 		});
+
+		const fatquotes = [
+				"i was made by lamp_shadr",
+				"ooopla",
+				"where the huzz at!",
+				"hello",
+				"my speechbubble is very misplaced",
+				"check it up",
+				"DURG3",
+				"AAAAAA<br><br><br>aluffuf<br>f",
+				"i got stacks on stacks",
+				"bars nd chains n shi",
+				"uhhm urp i      forgot"
+		];
+		const fat = document.querySelector("#fat");
+		const bubble = document.querySelector("#fatspeechbubble");
+		let lastindex = -1;
+
+		function setFrame(index) {
+			fat.style.backgroundPositionX = `-${index * 32}px`;
+		}
+		fat.onmouseleave = () => setFrame(0); // neutral
+		fat.onmouseenter = () => setFrame(1); //thoughts
+		fat.onmousedown = () => {
+			setFrame(2); //talm
+			let randomindex;
+			do {
+				randomindex = Math.floor(Math.random() * fatquotes.length);
+			} while (randomindex === lastindex);
+			bubble.textContent = fatquotes[randomindex];
+			lastindex = randomindex;
+		};
+		fat.onmouseup = () => setFrame(3); //доволен успехом
+
+
 	</script>
 </body>

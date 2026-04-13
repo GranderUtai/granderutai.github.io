@@ -32,3 +32,18 @@ hr {
     overflow: auto;
     margin-bottom: 25px;
 }
+.speechbubble {
+    display: inline-block;
+    border-width: 13px 13px 17px 32px;
+    border-style: solid;
+    border-color: transparent;
+    border-image-source: url("../images/bubble-9s.png");
+    border-image-slice: 13 13 17 32 fill;
+    border-image-repeat: stretch;
+    padding: 0 0 0 0;
+    color: #000000;
+    font-family: serif;
+    font-style: italic;
+    image-rendering: pixelated;
+    white-space: pre-wrap;
+}
