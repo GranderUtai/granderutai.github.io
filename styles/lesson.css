@@ -1,0 +1,108 @@
+/* Base Page Setup */
+body {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+    text-align: center;
+    line-height: 1.6;
+    color: #1a1a1a;
+    background-color: #fafafa;
+}
+
+/* Header & Footer Navigation */
+header, footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 2rem 0;
+    text-align: left; /* Keeps buttons/nav normal, overriding body center */
+}
+
+a.nav-btn {
+    text-decoration: none;
+    background: #2c2624;
+    color: #fff;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+/* Part of Speech Styling (via classes) */
+.noun      { color: #069eff; text-decoration: underline; text-decoration-style: solid}
+.verb      { color: #ff5141; text-decoration: underline; text-decoration-style: double}
+.adj       { color: #af60e8; text-decoration: underline; text-decoration-style: wavy}
+.grm { color: #f0ad4e;}
+
+.highlight-box {
+    background: rgb(81, 68, 62);
+    box-shadow: 0px 0px 10px #2c2624;
+    border-radius: 5px;
+    padding: 0.1px;
+    margin: 1rem 0;
+}
+
+/* Interactive Test Boxes */
+.test-box {
+    background: rgb(44, 38, 36);
+    border: 1px solid rgb(201, 193, 188);
+    border-radius: 8px;
+    padding: 1rem;
+    margin: 1rem 0;
+}
+
+.test-box p {
+    margin: 5px;
+}
+
+.test-sentence {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+.prompt {
+    font-style: italic;
+}
+.test-sentence {
+    font-size: 20px;
+}
+
+.test-sentence input {
+    font-size: 1rem;
+    color: #cac2bd;
+    padding: 0.25rem 0.5rem;
+    border: 2px solid rgba(204, 204, 204, 0.16);
+    background-color: #3c3531;
+    border-radius: 4px;
+    text-align: center;
+    outline: none;
+}
+
+.test-sentence input.correct { border-color: #5cb85c; background-color: #e8f8e8; }
+.test-sentence input.incorrect { border-color: #d9534f; background-color: #fde8e8; }
+
+.test-controls {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.test-controls button {
+    padding: 0.4rem 0.8rem;
+    border: 1px solid #ccc;
+    background: #f0f0f0;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.hint-text {
+    margin-top: 0.75rem;
+    font-size: 0.9rem;
+    color: #666;
+    font-style: italic;
+    display: none; /* Hidden by default */
+}
