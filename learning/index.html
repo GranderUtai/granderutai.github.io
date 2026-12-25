@@ -6,12 +6,17 @@
     <link rel="stylesheet" href="style.css">
     <style>
         p {color: #dadada}
+        .card {
+            background-color: #635744;
+            padding: 3px
+        }
     </style>
 </head>
 <body>
+<h1>task 1</h1>
 <div style="
 background-color: #403e3e;
-width: 75%; max-width: 500px; min-height: 300px;
+width: 75%; max-width: 500px; height: fit-content;
 padding: 10px; margin: 0 auto;
 display: flex; flex-direction: column; align-items: center;
 ">
@@ -25,6 +30,91 @@ display: flex; flex-direction: column; align-items: center;
     <p>click dis button--><span><button style="padding: 10px 5px">Lol xd</button></span>h<-- right here</p>
     <p>my preview is tweaking please come bcak ok it fixed</p>
     <p style="margin-top: 10px">text text txext tet text texte hahalol аг8ҕ9аощf</p>
+</div>
+<h1>task 2</h1>
+<div style="
+background-color: #403e3e;
+width: 75%; max-width: 500px; height: fit-content;
+padding: 10px; margin: 0 auto;
+display: flex; flex-direction: column; align-items: center;
+">
+    <p>horisontal list:</p>
+    <div style="display: flex; flex-direction: row; gap: 25px">
+    <p>1</p><p>2</p><p>3</p><p>4</p><p>5</p>
+    </div>
+    <p>vretical list:</p>
+    <div style="display: flex; flex-direction: column">
+        <p>1</p><p>2</p><p>3</p><p>4</p><p>5</p>
+    </div>
+    <p>align left (start):</p>
+    <div style="display: flex; flex-direction: row; width: 100%; gap: 10%; align-items: start;">
+        <p>1</p><p>2</p><p>3</p><p>4</p><p>5</p>
+    </div>
+    <p>grid:</p>
+    <div style="display: grid; grid-template-columns: repeat(4, 2fr); gap: 10%; align-items: center; height: fit-content">
+        <p class="card">1</p>
+        <p class="card">2</p>
+        <p class="card">3</p>
+        <p class="card" style="grid-column: span 2">4</p>
+        <p class="card">5</p>
+        <p class="card">6</p>
+        <p class="card">1</p>
+        <p class="card">2</p>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(2, 2fr); gap: 10%; align-items: center; height: fit-content">
+        <p class="card">1</p>
+        <p class="card">2</p>
+        <p class="card">3</p>
+        <p class="card">4</p>
+        <p class="card">5</p>
+        <p class="card">6</p>
+        <p class="card">1</p>
+        <p class="card">2</p>
+    </div>
+    <p>that was kinda ass dude its clipping</p>
+    <p>ok i kinda suck at grids ill relearn them when ill need to</p>
+</div>
+
+<div style="
+background-color: #403e3e;
+width: 75%; max-width: 500px; height: fit-content;
+padding: 10px; margin: 10px auto;
+display: flex; flex-direction: column; align-items: center;
+">
+
+    <div style="
+    width: 100%; height: 30px;
+    display: flex; flex-direction: row; align-items: start; justify-content: space-between; gap:10px
+    "> <!--top-->
+        <button style="height:100%;padding:0 10px">⌂</button>
+        <div style="height:100%; display: flex; flex-direction: row; align-items: start; justify-content: center; gap:6px">
+            <button style="height:100%;padding:0 10px">A</button>
+            <button style="height:100%;padding:0 10px">B</button>
+            <button style="height:100%;padding:0 10px">C</button>
+            <input style="height:100%;padding:0 10px" placeholder="obligatory search">
+        </div>
+    </div>
+
+    <div style="
+    width: 100%; max-width: 500px; height: fit-content;
+    padding: 10px; margin: 10px auto; gap:15px;
+    display: flex; flex-direction: column; align-items: center;
+    "> <!--list-->
+        <div style="background-color: #3c3531; gap:5px;width:100%;height:fit-content;min-height:100px; display: flex; flex-direction: row; align-items: start;">
+            <img src="../images/fatudinious.png" height=100px>
+            <div style="display:flex;flex-direction:column;align-items:center">
+                <h1 style="color: #dadada">Card title</h1>
+                <p>lalala lalala target locked 🔓 ➡️ 🔒 devil mode unlocked 🔒 ➡️ 🔓 😈 😈 😈 no more playing ready ?Iam class A ready impossible</p>
+            </div>
+        </div>
+        <div style="background-color: #3c3531; gap:5px;width:100%;height:fit-content;min-height:100px; display: flex; flex-direction: row; align-items: start;">
+            <img src="../images/redxicon.png" height=100px>
+            <div style="display:flex;flex-direction:column;align-items:center">
+                <h1 style="color: #dadada">i should get more images</h1>
+                <p>also i really should make these into a class but i dont feel like making  a whole class just for this ahaha excluse me. ooops the text is leaking from the card how do i fix this minmax doesnt work<br/>wait im a genius i can use <span style="color:#1bd86a;font-weight: bold">height:fit-content;min-height:100px;</span></p>
+            </div>
+        </div>
+    </div>
 </div>
 </body>
 </html>
